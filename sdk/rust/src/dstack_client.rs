@@ -89,6 +89,8 @@ impl DstackClient {
         }
     }
 
+    pub fn new_with_client(endpoint, ClientKind)
+
     async fn send_rpc_request<S: Serialize, D: DeserializeOwned>(
         &self,
         path: &str,
